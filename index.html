@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://misuctiafrovjtnznaej.supabase.co; connect-src https://misuctiafrovjtnznaej.supabase.co; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>GUDEX — O console dos streamers</title>
   <meta name="description" content="GUDEX: launcher para PC com jogos e ferramentas que deixam a sua live do TikTok mais divertida.">
@@ -16,7 +16,6 @@
   <header class="nav">
     <a href="#inicio" class="brand"><img src="cube.svg" alt="" width="22" height="22"> GUDEX</a>
     <nav class="nav-links">
-      <a href="#jogos">Jogos</a>
       <a href="#como-funciona">Como comprar</a>
       <a href="#duvidas">Dúvidas</a>
       <a href="https://discord.gg/qebdHeUEPe" class="nav-cta" target="_blank" rel="noopener noreferrer">Entrar no Discord</a>
@@ -31,8 +30,7 @@
       <div class="tagline">O console dos streamers</div>
       <p class="desc">Jogos para a sua live do TikTok em que o chat participa. Entre no nosso Discord para comprar, tirar dúvidas e saber dos lançamentos.</p>
       <div class="hero-buttons">
-        <a href="#jogos" class="btn">Ver jogos</a>
-        <a href="https://discord.gg/qebdHeUEPe" class="btn btn-ghost" target="_blank" rel="noopener noreferrer" data-discord>Entrar no Discord</a>
+        <a href="https://discord.gg/qebdHeUEPe" class="btn" target="_blank" rel="noopener noreferrer">Entrar no Discord</a>
       </div>
     </section>
 
@@ -57,20 +55,6 @@
       </div>
     </section>
 
-    <!-- JOGOS (carregados automaticamente das releases) -->
-    <section class="container" id="jogos">
-      <div class="section-title">
-        <h2>Jogos</h2>
-        <p>Todo jogo novo que sai aparece aqui automaticamente.</p>
-      </div>
-      <div class="games-grid" id="lista-jogos"></div>
-      <p class="games-status" id="status-jogos">Carregando jogos…</p>
-      <p class="secure-note">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-        Todas as compras são feitas pelo nosso Discord oficial.
-      </p>
-    </section>
-
     <!-- COMO FUNCIONA -->
     <section class="container" id="como-funciona">
       <div class="section-title">
@@ -84,7 +68,7 @@
         </div>
         <div class="card step">
           <h3>Escolha e compre</h3>
-          <p>Escolha o jogo e faça a compra direto pelo Discord.</p>
+          <p>Veja os jogos disponíveis e faça a compra direto pelo Discord.</p>
         </div>
         <div class="card step">
           <h3>Comece a live</h3>
@@ -122,7 +106,7 @@
     <section class="container">
       <div class="card cta-final">
         <h2>Pronto para deixar sua live mais divertida?</h2>
-        <p>Entre no Discord e escolha seu primeiro jogo.</p>
+        <p>Entre no Discord e conheça os jogos.</p>
         <div class="hero-buttons">
           <a href="https://discord.gg/qebdHeUEPe" class="btn" target="_blank" rel="noopener noreferrer">Entrar no Discord</a>
         </div>
@@ -140,6 +124,5 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
 </body>
 </html>
